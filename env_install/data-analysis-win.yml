@@ -1,0 +1,19 @@
+# conda env create -f env_install/data-analysis-win.yml
+name: data-analysis-win
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - stumpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - tsfresh
+  - seaborn
+  - statsmodels
+  - plotly
+  - spyder
+  - pip

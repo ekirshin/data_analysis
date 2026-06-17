@@ -1,0 +1,30 @@
+# conda env create -f env_install/ml-win.yml
+name: ml-win
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - statsmodels
+  - tsfresh
+  - plotly
+  - jupyterlab
+  - ipykernel
+  - openpyxl
+  - pyarrow
+  - numba
+  - tqdm
+  - spyder
+  - pytorch=2.12
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.8
+  - pip
